@@ -1,4 +1,4 @@
-# Sensors:
+# Sensors
 
 The following sensors were used in this product:
 
