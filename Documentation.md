@@ -1,3 +1,7 @@
+# Plant Health Tracker
+
+Welcome to the plant health tracker project! This wiki provides documentation for all things related to the plant health tracker.
+
 # Team Members
 
 Here are the people who made this project possible:
