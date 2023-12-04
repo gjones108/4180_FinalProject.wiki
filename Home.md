@@ -5,7 +5,7 @@ This README.md provides a short
 # Team Members: Garret Jones, Supratim Kundu, James Whitfield, and Adrian Duke
 
 Powered by an Mbed NXP LPC1768 and three sensors, the Plant Health Tracker (PHT) provides its users with a simple and efficient way to keep track of their beloved plants. 
-The PHT has a micro LCD screen for displaying plant data and a rotary pulse knob for naviagating UI. All of the sensor data gathered from the PHT is sent to a database for further analysis.
+PHT has a micro LCD screen for displaying plant data and a rotary pulse knob for naviagating UI. All of the sensor data gathered from PHT is sent to a database for further analysis.
 
 There are three sensors which gather a total of 4 streams of data: temperature, humidity, light, and moisture. For more information on these sensors and how their data is processed and stored, refer to the sensor documentation below. 
 
