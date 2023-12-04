@@ -1,1 +1,7 @@
-Welcome to the 4180_FinalProject wiki!
+Welcome to the Plant Health Tracker Wiki. Please refer to the links below.
+
+[Documentation](www.google.com)
+
+[Implementation](www.bing.com)
+
+[Media](www.liveleak.com)
