@@ -1,6 +1,6 @@
 # Photos
 Here are some pictures of the plant health tracker. 
-<img src="https://i.imgur.com/cjlsoBQ.jpeg" style="height: 730px; width: 730px;">
+<img src="https://i.imgur.com/cjlsoBQ.jpeg" style="height: 330px; width: 730px;">
 
 
 # Demonstration Videos
