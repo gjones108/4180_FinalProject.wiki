@@ -22,11 +22,15 @@ The following sensors were used in this product:
 
 * Processor: Arm Mbed LPC1768 (https://www.sparkfun.com/products/retired/9564)
 
+
 * uLCD: 144-G2 (https://os.mbed.com/users/4180_1/notebook/ulcd-144-g2-128-by-128-color-lcd/)
+
 
 * Bluetooth: Bluefruit LE UART (https://os.mbed.com/users/4180_1/notebook/adafruit-bluefruit-le-uart-friend---bluetooth-low-/)
 
+
 * Wi-Fi: ESP8266 HUZZAH (https://os.mbed.com/teams/Ece-4180-team-who/wiki/Using-Adafruit-ESP8266-Huzzah)
+
 
 * Rotary Encoder: KY-040 (https://www.rcscomponents.kiev.ua/datasheets/ky-040-datasheet.pdf)
 
