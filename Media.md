@@ -1,0 +1,1 @@
+This page contains photos and demonstration videos of the product.
