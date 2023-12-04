@@ -1,13 +1,13 @@
 # Photos
 Here are some pictures of the plant health tracker. 
-<img src="https://i.imgur.com/cjlsoBQ.jpeg" style="height: 330px; width: 730px;">
+<img src="https://i.imgur.com/cjlsoBQ.jpeg" style="height: 730px; width: 730px;">
 
 
 # Demonstration Videos
 Here are some demo videos which show the PHT in action.
-<video src="https://www.youtube.com/watch?v=dQw4w9WgXcQ" controls="controls" style="max-width: 730px;">
+<video src="" controls="controls" style="max-width: 730px;">
 </video>
-
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 # Other Details
 
