@@ -1,7 +1,7 @@
 Welcome to the Plant Health Tracker Wiki. Please refer to the links below.
 
-[Documentation](www.google.com)
+[Documentation](Documentation)
 
-[Implementation](www.bing.com)
+[Implementation](Implementation)
 
-[Media](www.liveleak.com)
+[Media](Media)
