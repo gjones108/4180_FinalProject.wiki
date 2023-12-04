@@ -4,12 +4,12 @@ The following sensors were used in this product:
 
 * Temp/Humidity: HTU21D-F (https://www.adafruit.com/product/1899)
   * I2C Operates on 0x40 7-bit address (0x80 8-bit)
-  * Data measured and recorded in tempHumThread
+  * Data measured and recorded in tempHumThread variable
 
 
 * Lux (Light): LTR-303ALS-01 (https://www.adafruit.com/product/5610)
   * I2C Operates on 0x29 7-bit address (0x52 8-bit)
-  * Data measured and recorded in lightSensorThread
+  * Data measured and recorded in lightSensorThread variable
 
 
 * Moisture: DFRobot SEN0193 (https://www.dfrobot.com/product-1385.html)
