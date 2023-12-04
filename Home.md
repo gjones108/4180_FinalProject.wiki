@@ -1,1 +1,3 @@
-Welcome to the 4180_FinalProject wiki!
+Welcome to the Plant Health Tracker documentation!
+
+
