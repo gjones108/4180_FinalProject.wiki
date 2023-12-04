@@ -38,3 +38,10 @@ The following sensors were used in this product:
 # Schematic
 
 This is the component-level circuit schematic of the product.
+
+
+# Other Details
+
+For documentation about this product's functionality and usage instructions, please refer to the [Documentation](https://github.com/gjones108/4180_FinalProject/wiki/Documentation) page.
+
+For demonstration videos and product images, please see the [Media](https://github.com/gjones108/4180_FinalProject/wiki/Media) page.
