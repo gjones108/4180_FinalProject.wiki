@@ -1,4 +1,9 @@
-This page contains photos and demonstration videos of the product.
+# Photos
+Here are some pictures of the plant health tracker. 
+
+
+# Demonstration Videos
+Here are some demo videos which show the PHT in action.
 
 
 # Other Details
