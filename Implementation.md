@@ -39,7 +39,7 @@ The following sensors were used in this product:
 
 This is the component-level circuit schematic of the product.
 
-<img src="https://i.imgur.com/fCQHvUP.gif" style="height: 730px; width: 730px;">
+<img src="https://i.imgur.com/m5CffYq.png" style="height: 730px; width: 730px;">
 
 
 # Other Details
