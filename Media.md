@@ -10,8 +10,7 @@ Here are some pictures of the plant health tracker.
 # Demonstration Videos
 Here is a demo video which shows the PHT in action. Please click on the thumbnail image to open the video.
 <video src="" controls="controls" style="max-width: 730px;">
-</video>
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+</video> [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 
 # Other Details
