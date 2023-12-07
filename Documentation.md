@@ -17,7 +17,7 @@ Here are the people who made this project possible:
 
 # Introduction
 
-The Plant Health Tracker (PHT) is a device that provides its users with a simple and efficient way to keep track of their beloved plants. The PHT is equipped with a wide variety of sensors which collect data on temperature, humidity, light, and soil moisture. It also has a micro LCD screen for displaying this plant data and a rotary knob for navigating information on the LCD screen. Additionally, the device is capable of connecting to WiFi and displaying more detailed data on a Windows application. Finally, it sounds an alarm when the plant reaches critical moisture conditions. This threshold can be customised in the Windows app.
+The Plant Health Tracker (PHT) is a device that provides its users with a simple and efficient way to keep track of their beloved plants. The PHT is equipped with a wide variety of sensors which collect data on temperature, humidity, light, and soil moisture. It also has a micro LCD screen for displaying this plant data and a rotary knob for navigating information on the LCD screen. Additionally, the device is capable of connecting to a computer via USB and displaying more detailed data on a Windows application. Finally, it sounds an alarm when the plant reaches critical moisture conditions. This threshold can be customized in the Windows app.
 
 # Instructions
 
