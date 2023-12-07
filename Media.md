@@ -1,9 +1,9 @@
 # Photos
 Here are some pictures of the plant health tracker. 
-<img src="https://i.imgur.com/cjlsoBQ.jpeg" style="height: 730px; width: 730px;">
-<img src="https://i.imgur.com/cjlsoBQ.jpeg" style="height: 730px; width: 730px;">
-<img src="https://i.imgur.com/cjlsoBQ.jpeg" style="height: 730px; width: 730px;">
-<img src="https://i.imgur.com/cjlsoBQ.jpeg" style="height: 730px; width: 730px;">
+<img src="https://i.imgur.com/8iTNfUo.jpeg" style="height: 730px; width: 730px;">
+<img src="https://i.imgur.com/tMhucs3.jpeg" style="height: 730px; width: 730px;">
+<img src="https://i.imgur.com/kGfw0U0.png" style="height: 730px; width: 730px;">
+<img src="https://i.imgur.com/bf9M3KN.png" style="height: 730px; width: 730px;">
 
 
 # Demonstration Videos
