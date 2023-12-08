@@ -21,7 +21,7 @@ The Plant Health Tracker (PHT) is a device that provides its users with a simple
 
 # Instructions
 
-In order to use this product, follow these simple instructions and the PHT will be up and running in no time. First, plug in the wall adapter into a power socket. Next, insert the elongated black extension into the soil of your potted plant. At this point, the LCD screen should light up and display data about your plant. Now you are ready to use the PHT! Rotate the knob to change the information displayed on the LCD. If you want to see more information about your plant, open the Windows app. This app lets you change the moisture alarm threshold, and view all plant data at once.
+In order to use this product, follow these simple instructions and the PHT will be up and running in no time. First, plug in the wall adapter into a power socket. Next, insert the elongated black extension into the soil of your potted plant, and press the power button. At this point, the LCD screen should light up and display data about your plant. The onboard blue LEDs light up in a pattern once the device is powered on to indicate everything is functional. Now you are ready to use the PHT! Rotate the knob to change the information displayed on the LCD. If you want to see more information about your plant, open the Windows app. This app lets you change the moisture alarm threshold, and view all plant data at once. A separate red LED lights up if the alarm feature is turned on. This can be turned off using a switch.
 
 # Other Details
 
