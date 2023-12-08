@@ -9,11 +9,15 @@ Here are the people who made this project possible:
 
 * Garrett Jones, Electrical Engineering, Georgia Institute of Technology
 
+
 * Supratim Kundu, Computer Engineering, Georgia Institute of Technology
+
 
 * James Whitfield, Computer Engineering, Georgia Institute of Technology
 
+
 * Adrian Duke, Computer Engineering, Georgia Institute of Technology
+
 
 # Introduction
 
