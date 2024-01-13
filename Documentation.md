@@ -1,3 +1,5 @@
+* Work In Progress - More features to be implemented will require redoing this documentation page
+
 # Plant Health Tracker
 
 Welcome to the plant health tracker project! This wiki provides documentation for all things related to the plant health tracker.
@@ -29,7 +31,7 @@ In order to use this product, follow these simple instructions and the PHT will 
 
 # Other Details
 
-For details on what hardware and software is used in this product, please refer to the [Implementation](https://github.com/gjones108/4180_FinalProject/wiki/Implementation) page.
+For details on what hardware and software is used in this product, please refer to the [Implementation]() page.
 
-For demonstration videos and product images, please see the [Media](https://github.com/gjones108/4180_FinalProject/wiki/Media) page.
+For demonstration videos and product images, please see the [Media]() page.
 
